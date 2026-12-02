@@ -1,5 +1,5 @@
 # 調査対象店舗（python -m wage_survey.main --sync-stores で公式サイトから自動更新）
-# shard: 調査する曜日（0=月 … 6=日）。手で変えた値は次回の自動更新でも維持されます
+# shard: 調査グループ（0〜6、日曜にグループ順に実行）。手で変えた値は次回の自動更新でも維持されます
 stores:
 - id: dospara-sapporo
   name: ドスパラ札幌店
@@ -16,8 +16,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 札幌店
-  shard: 6
   enabled: true
+  shard: 6
 - id: dospara-morioka
   name: ドスパラ盛岡都南店
   region: 北海道・東北
@@ -33,8 +33,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 盛岡都南店
-  shard: 6
   enabled: true
+  shard: 6
 - id: dospara-sendai
   name: ドスパラ仙台店
   region: 北海道・東北
@@ -50,8 +50,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 仙台店
-  shard: 3
   enabled: true
+  shard: 3
 - id: dospara-koriyama
   name: ドスパラ郡山安積店
   region: 北海道・東北
@@ -67,8 +67,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 郡山安積店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-akihabara
   name: ドスパラ秋葉原本店
   region: 関東
@@ -84,8 +84,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 秋葉原本店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-hachioji
   name: ドスパラ八王子店
   region: 関東
@@ -101,8 +101,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 八王子店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-machida
   name: ドスパラ町田店
   region: 関東
@@ -118,8 +118,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 町田店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-omiya
   name: ドスパラ大宮店
   region: 関東
@@ -135,8 +135,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 大宮店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-chiba
   name: ドスパラ千葉店
   region: 関東
@@ -152,8 +152,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 千葉店
-  shard: 6
   enabled: true
+  shard: 6
 - id: dospara-kawasaki
   name: ドスパラ川崎店
   region: 関東
@@ -169,8 +169,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 川崎店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-yokohama
   name: ドスパラ横浜駅前店
   region: 関東
@@ -186,8 +186,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 横浜駅前店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-zama
   name: ドスパラ座間相武台店
   region: 関東
@@ -203,8 +203,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 座間相武台店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-maebashi
   name: ドスパラ前橋インターアカマル店
   region: 関東近辺
@@ -220,8 +220,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 前橋インターアカマル店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-utsunomiya
   name: ドスパラ宇都宮鶴田店
   region: 関東近辺
@@ -237,8 +237,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 宇都宮鶴田店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-mito
   name: ドスパラ水戸赤塚店
   region: 関東近辺
@@ -254,8 +254,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 水戸赤塚店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-niigata
   name: ドスパラ新潟店
   region: 中部
@@ -271,8 +271,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 新潟店
-  shard: 3
   enabled: true
+  shard: 3
 - id: dospara-toyama
   name: ドスパラ富山本郷店
   region: 中部
@@ -288,8 +288,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 富山本郷店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-hakusan
   name: ドスパラ白山フェアモール松任店
   region: 中部
@@ -305,8 +305,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 白山フェアモール松任店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-fukui
   name: ドスパラ福井日之出店
   region: 中部
@@ -322,8 +322,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 福井日之出店
-  shard: 6
   enabled: true
+  shard: 6
 - id: dospara-kofu
   name: ドスパラ甲府飯田店
   region: 中部
@@ -339,8 +339,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 甲府飯田店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-nagano
   name: ドスパラ長野稲里店
   region: 中部
@@ -356,8 +356,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 長野稲里店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-shizuoka
   name: ドスパラ静岡東瀬名店
   region: 中部
@@ -373,8 +373,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 静岡東瀬名店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-fuji
   name: ドスパラ富士青葉店
   region: 中部
@@ -390,8 +390,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 富士青葉店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-hamamatsu
   name: ドスパラ浜松店
   region: 中部
@@ -407,8 +407,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 浜松店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-nagoya-osu
   name: ドスパラ名古屋・大須店
   region: 中部
@@ -425,8 +425,8 @@ stores:
     match:
     - 名古屋・大須店
     - 大須店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-tsu
   name: ドスパラ津ラッツ店
   region: 中部
@@ -442,8 +442,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 津ラッツ店
-  shard: 3
   enabled: true
+  shard: 3
 - id: dospara-namba
   name: ドスパラ大阪・なんば店
   region: 関西
@@ -507,8 +507,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 堺七道店
-  shard: 3
   enabled: true
+  shard: 3
 - id: dospara-kyoto
   name: ドスパラ京都店
   region: 関西
@@ -524,8 +524,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 京都店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-kobe-sannomiya
   name: ドスパラ神戸・三宮店
   region: 関西
@@ -542,8 +542,8 @@ stores:
     match:
     - 神戸・三宮店
     - 三宮店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-himeji
   name: ドスパラ姫路MEGAドン・キホーテ広畑店
   region: 関西
@@ -560,8 +560,8 @@ stores:
     match:
     - 姫路MEGAドン・キホーテ広畑店
     - キホーテ広畑店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-hiroshima
   name: ドスパラ広島店
   region: 中国・四国
@@ -577,8 +577,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 広島店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-fukuyama
   name: ドスパラ福山ココローズ店
   region: 中国・四国
@@ -594,8 +594,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 福山ココローズ店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-tokushima
   name: ドスパラ徳島住吉店
   region: 中国・四国
@@ -611,8 +611,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 徳島住吉店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-matsuyama
   name: ドスパラ松山環状枝松店
   region: 中国・四国
@@ -628,8 +628,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 松山環状枝松店
-  shard: 6
   enabled: true
+  shard: 6
 - id: dospara-hakata
   name: ドスパラ博多店
   region: 九州・沖縄
@@ -645,8 +645,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 博多店
-  shard: 0
   enabled: true
+  shard: 0
 - id: dospara-saga
   name: ドスパラ佐賀南部バイパス店
   region: 九州・沖縄
@@ -662,8 +662,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 佐賀南部バイパス店
-  shard: 1
   enabled: true
+  shard: 1
 - id: dospara-oita
   name: ドスパラ大分光吉インター店
   region: 九州・沖縄
@@ -679,8 +679,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 大分光吉インター店
-  shard: 2
   enabled: true
+  shard: 2
 - id: dospara-kumamoto
   name: ドスパラ熊本浜線店
   region: 九州・沖縄
@@ -696,8 +696,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 熊本浜線店
-  shard: 3
   enabled: true
+  shard: 3
 - id: dospara-miyazaki
   name: ドスパラ宮崎恒久店
   region: 九州・沖縄
@@ -713,8 +713,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 宮崎恒久店
-  shard: 4
   enabled: true
+  shard: 4
 - id: dospara-kagoshima
   name: ドスパラ鹿児島アクロスプラザ与次郎店
   region: 九州・沖縄
@@ -730,8 +730,8 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 鹿児島アクロスプラザ与次郎店
-  shard: 5
   enabled: true
+  shard: 5
 - id: dospara-okinawa
   name: ドスパラ浦添城間店
   region: 九州・沖縄
@@ -747,5 +747,5 @@ stores:
     url: https://tw-saiyou.snar.jp/index.aspx?id=2BvD_nYsgcM
     match:
     - 浦添城間店
-  shard: 6
   enabled: true
+  shard: 6
