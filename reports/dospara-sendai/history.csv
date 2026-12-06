@@ -3,3 +3,4 @@ date,store_id,own_hourly,direct_n,direct_median,direct_max,indirect_n,indirect_m
 2026-11-08,dospara-sendai,,1,1400.0,1400.0,668,1250.0,1400.0,2706,1400.0,1130.0
 2026-11-27,dospara-sendai,,0,,,674,1250.0,1400.0,3016,,1135.0
 2026-11-29,dospara-sendai,,0,,,693,1250.0,1400.0,3017,,1130.0
+2026-12-06,dospara-sendai,,0,,,595,1250.0,1400.0,2378,,1130.0
