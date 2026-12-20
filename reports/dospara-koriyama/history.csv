@@ -5,3 +5,4 @@ date,store_id,own_hourly,direct_n,direct_median,direct_max,indirect_n,indirect_m
 2026-11-29,dospara-koriyama,,0,,,267,1150.0,1300.0,616,,1120.0
 2026-12-06,dospara-koriyama,,0,,,224,1150.0,1350.0,499,,1120.0
 2026-12-13,dospara-koriyama,,0,,,223,1180.0,1350.0,492,,1130.0
+2026-12-20,dospara-koriyama,,3,1150.0,1150.0,233,1200.0,1350.0,488,1150.0,1137.0
