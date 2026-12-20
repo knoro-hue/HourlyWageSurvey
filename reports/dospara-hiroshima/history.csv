@@ -5,3 +5,4 @@ date,store_id,own_hourly,direct_n,direct_median,direct_max,indirect_n,indirect_m
 2026-11-29,dospara-hiroshima,,5,1400.0,1800.0,668,1300.0,1400.0,3372,1550.0,1200.0
 2026-12-06,dospara-hiroshima,,3,1500.0,1800.0,622,1280.0,1400.0,2308,1550.0,1200.0
 2026-12-13,dospara-hiroshima,,2,1550.0,1800.0,636,1300.0,1400.0,2311,1550.0,1200.0
+2026-12-20,dospara-hiroshima,,3,1300.0,1800.0,633,1300.0,1426.5,2509,1300.0,1200.0
