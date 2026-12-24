@@ -1,0 +1,9 @@
+name: 一時確認（求人媒体）
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python .github/probe/probe_media.py
