@@ -206,7 +206,7 @@ stores:
   enabled: true
   shard: 1
 - id: dospara-maebashi
-  name: ドスパラ前橋インターアカマル店
+  name: ドスパラ宇都宮鶴田店
   region: 関東近辺
   prefecture_label: 群馬県
   address: 群馬県高崎市中尾町44−1 アカマル内
@@ -428,7 +428,7 @@ stores:
   enabled: true
   shard: 2
 - id: dospara-tsu
-  name: ドスパラ津ラッツ店
+  name: ドスパラ大阪・なんば店
   region: 中部
   prefecture_label: 三重県
   address: 三重県津市藤方716 ベイスクエア津 ラッツ1F
@@ -527,7 +527,7 @@ stores:
   enabled: true
   shard: 4
 - id: dospara-kobe-sannomiya
-  name: ドスパラ神戸・三宮店
+  name: ドスパラ姫路MEGAドン・キホーテ広畑店
   region: 関西
   prefecture_label: 兵庫県
   address: 兵庫県神戸市中央区三宮町1-9-1 センタープラザ3F
